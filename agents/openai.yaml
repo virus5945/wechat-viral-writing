@@ -1,0 +1,4 @@
+interface:
+  display_name: "公众号爆文写作"
+  short_description: "帮助新手完成公众号爆文选题、标题、大纲和正文"
+  default_prompt: "Use $wechat-viral-writing to turn my topic into a WeChat viral article draft."
